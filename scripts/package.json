@@ -1,0 +1,11 @@
+{
+  "name": "healing-scene-tools",
+  "private": true,
+  "type": "module",
+  "description": "治愈小场景：逐帧渲染（playwright-core + 本机 Chrome）和 three.js",
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "playwright-core": "^1.64.1",
+    "three": "^0.187.0"
+  }
+}
